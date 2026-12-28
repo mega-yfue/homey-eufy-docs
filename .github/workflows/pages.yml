@@ -72,7 +72,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: mega-yfue/eufy-sdk
-          ref: main
+          ref: homey-app
           path: _eufy-sdk
           persist-credentials: false
           sparse-checkout-cone-mode: false
